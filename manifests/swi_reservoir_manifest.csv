@@ -1,0 +1,2 @@
+CellName,Jammer,PoolType,Seed,NumScenarios,FramesPerScenario,TargetFrames,ValidatedFiles,ValidatedFrames,ElapsedSec,SessionPath,ArchivePath,Status
+SWI_Reservoir,SWI,AdaptationReservoir,51000,225,4,900,225,900,36.3681627,C:\Users\user\OneDrive\Yeungnam University\Papers-Yeungnam\3. Information Fusion (FOCUS)\Dataset\ChangShuoRadioData\csrd_simulation_output\session_20260416_143611,C:\Users\user\OneDrive\Yeungnam University\Papers-Yeungnam\3. Information Fusion (FOCUS)\Dataset\Phase1_FinalDataset\SWI_Reservoir_Raw\SWI_Reservoir\session_20260416_143611,PASS

@@ -1,0 +1,37 @@
+{
+  "dataset_generation": {
+    "seen_cell_base_seed": 31000,
+    "seen_split_base_seed": 41000,
+    "swi_reservoir_seed": 51000,
+    "swi_testbank_seed": 52000
+  },
+  "adaptation_runs": [
+    {
+      "run": 1,
+      "support_sampling_seed": 61001,
+      "model_init_seed": 62001
+    },
+    {
+      "run": 2,
+      "support_sampling_seed": 61002,
+      "model_init_seed": 62002
+    },
+    {
+      "run": 3,
+      "support_sampling_seed": 61003,
+      "model_init_seed": 62003
+    },
+    {
+      "run": 4,
+      "support_sampling_seed": 61004,
+      "model_init_seed": 62004
+    },
+    {
+      "run": 5,
+      "support_sampling_seed": 61005,
+      "model_init_seed": 62005
+    }
+  ],
+  "support_sampling_rule": "Within each run, draw nested 1/5/10-shot support sets from the 900-sample SWI adaptation reservoir using the run's support_sampling_seed.",
+  "leakage_rule": "Seen train/validation, SWI reservoir, and SWI fixed test bank remain disjoint."
+}

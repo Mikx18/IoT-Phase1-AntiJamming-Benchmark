@@ -1,0 +1,2 @@
+CellName,Jammer,PoolType,Seed,NumScenarios,FramesPerScenario,TargetFrames,ValidatedFiles,ValidatedFrames,ElapsedSec,SessionPath,ArchivePath,Status
+SWI_TestBank,SWI,FixedTestBank,52000,25,4,100,25,100,2.731978,C:\Users\user\OneDrive\Yeungnam University\Papers-Yeungnam\3. Information Fusion (FOCUS)\Dataset\ChangShuoRadioData\csrd_simulation_output\session_20260416_170436,C:\Users\user\OneDrive\Yeungnam University\Papers-Yeungnam\3. Information Fusion (FOCUS)\Dataset\Phase1_FinalDataset\SWI_TestBank_Raw\SWI_TestBank\session_20260416_170436,PASS

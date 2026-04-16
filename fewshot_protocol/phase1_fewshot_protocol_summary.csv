@@ -1,0 +1,6 @@
+Run,SupportSamplingSeed,ModelInitializationSeed,Shot1Count,Shot5Count,Shot10Count,Shot1LastFrameID,Shot5LastFrameID,Shot10LastFrameID,Status
+Run_1,61001,62001,1,5,10,scenario_000018_frame_01,scenario_000214_frame_03,scenario_000112_frame_02,PASS
+Run_2,61002,62002,1,5,10,scenario_000073_frame_01,scenario_000094_frame_01,scenario_000131_frame_03,PASS
+Run_3,61003,62003,1,5,10,scenario_000032_frame_01,scenario_000097_frame_04,scenario_000049_frame_04,PASS
+Run_4,61004,62004,1,5,10,scenario_000193_frame_02,scenario_000197_frame_01,scenario_000203_frame_04,PASS
+Run_5,61005,62005,1,5,10,scenario_000106_frame_04,scenario_000104_frame_01,scenario_000206_frame_02,PASS

@@ -1,0 +1,26 @@
+Phase-1 few-shot protocol freeze
+================================
+
+Seed manifest used : C:\Users\user\OneDrive\Yeungnam University\Papers-Yeungnam\3. Information Fusion (FOCUS)\Dataset\Phase1_FinalDataset\manifests\Phase1_Seed_Manifest.csv
+Reservoir session  : C:\Users\user\OneDrive\Yeungnam University\Papers-Yeungnam\3. Information Fusion (FOCUS)\Dataset\Phase1_FinalDataset\SWI_Reservoir_Raw\SWI_Reservoir\session_20260416_143611
+Test-bank session  : C:\Users\user\OneDrive\Yeungnam University\Papers-Yeungnam\3. Information Fusion (FOCUS)\Dataset\Phase1_FinalDataset\SWI_TestBank_Raw\SWI_TestBank\session_20260416_170436
+
+Frozen dataset-generation seeds
+-------------------------------
+Seen cell base seed : 31000
+Seen split base seed: 41000
+SWI reservoir seed  : 51000
+SWI test-bank seed  : 52000
+
+Frozen counts
+-------------
+SWI reservoir frames: 900
+SWI test-bank frames: 100
+
+Rules
+-----
+1) Support samples are drawn ONLY from the SWI reservoir.
+2) The SWI fixed test bank is used as-is for every run.
+3) Within each run, support sets are nested: 1-shot subset of 5-shot subset of 10-shot.
+4) Support sampling seeds and model-init seeds are distinct across runs.
+5) This helper creates manifests only; it does not modify archived dataset files.

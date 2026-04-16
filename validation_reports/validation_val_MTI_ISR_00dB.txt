@@ -1,0 +1,14 @@
+Validation summary
+------------------
+Total files           : 10
+Loaded files          : 10
+Failed files          : 0
+Total frames          : 40
+Bad length frames     : 0
+NaN frames            : 0
+Missing annotations   : 0
+Bad sample-rate meta  : 0
+Bad tx frame-len meta : 0
+
+Detailed issues
+---------------

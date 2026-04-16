@@ -1,0 +1,15 @@
+Category,Name,Run,ShotCount,Seed,Notes
+DATASET_GENERATION,SEEN_CELL_BASE,,,31000,Base seed for seen-pool cell generation; per-cell seed = 31000 + (cell index - 1).
+DATASET_GENERATION,SEEN_SPLIT_BASE,,,41000,Base seed for seen train/val splitting; per-cell split seed = 41000 + (cell index - 1).
+DATASET_GENERATION,SWI_RESERVOIR,,,51000,Frozen seed for SWI adaptation reservoir generation.
+DATASET_GENERATION,SWI_TESTBANK,,,52000,Frozen seed for SWI fixed test-bank generation.
+ADAPTATION,SUPPORT_SAMPLING,Run_1,1/5/10 (nested),61001,"Use one support-sampling seed per run. Within the run, sample once from the SWI reservoir and form nested subsets: 1-shot ⊂ 5-shot ⊂ 10-shot."
+ADAPTATION,MODEL_INITIALIZATION,Run_1,,62001,Use a distinct model-initialization seed for each run.
+ADAPTATION,SUPPORT_SAMPLING,Run_2,1/5/10 (nested),61002,"Use one support-sampling seed per run. Within the run, sample once from the SWI reservoir and form nested subsets: 1-shot ⊂ 5-shot ⊂ 10-shot."
+ADAPTATION,MODEL_INITIALIZATION,Run_2,,62002,Use a distinct model-initialization seed for each run.
+ADAPTATION,SUPPORT_SAMPLING,Run_3,1/5/10 (nested),61003,"Use one support-sampling seed per run. Within the run, sample once from the SWI reservoir and form nested subsets: 1-shot ⊂ 5-shot ⊂ 10-shot."
+ADAPTATION,MODEL_INITIALIZATION,Run_3,,62003,Use a distinct model-initialization seed for each run.
+ADAPTATION,SUPPORT_SAMPLING,Run_4,1/5/10 (nested),61004,"Use one support-sampling seed per run. Within the run, sample once from the SWI reservoir and form nested subsets: 1-shot ⊂ 5-shot ⊂ 10-shot."
+ADAPTATION,MODEL_INITIALIZATION,Run_4,,62004,Use a distinct model-initialization seed for each run.
+ADAPTATION,SUPPORT_SAMPLING,Run_5,1/5/10 (nested),61005,"Use one support-sampling seed per run. Within the run, sample once from the SWI reservoir and form nested subsets: 1-shot ⊂ 5-shot ⊂ 10-shot."
+ADAPTATION,MODEL_INITIALIZATION,Run_5,,62005,Use a distinct model-initialization seed for each run.
